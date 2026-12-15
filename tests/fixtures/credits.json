@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "ci_fixture": {
+      "kind": "dataset",
+      "author": "Project test fixture",
+      "title": "Minimal pipeline fixture",
+      "license": "CC0-1.0",
+      "url": "https://example.com"
+    }
+  }
+}
