@@ -1,0 +1,17 @@
+DATASET ATTRIBUTION AND THIRD-PARTY MATERIALS
+
+This repository includes the following source files supplied by the project owner
+from the Kaggle dataset “Santa 2026 SOTA Portfolio Programs” by ozertuu:
+- data/raw/best_programs.csv
+- data/raw/credits.json
+
+Dataset page: https://www.kaggle.com/datasets/ozertuu/santa-2026-sota-portfolio-programs
+The uploaded dataset listing identified the dataset as Apache 2.0. The dataset's own
+credits.json records 80 upstream source references (32 datasets and 48 notebook/kernel
+entries). See DATA_SOURCES.md and reports/processed/credit_ledger.csv for the recorded
+source metadata. The original creators and their linked work retain their respective
+rights and attributions.
+
+The MIT license in LICENSE applies to the original software code and documentation
+authored for this repository; it does not replace or override third-party dataset
+licenses, competition rules, or upstream attribution requirements.

@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: stg_program_metrics
+    columns:
+      - name: id
+        tests: [not_null, unique]
+      - name: instruction_count
+        tests: [not_null]
+      - name: structural_valid
+        tests: [not_null]
+  - name: stg_operator_usage
+    columns:
+      - name: operator
+        tests:
+          - not_null
+          - unique
+      - name: operation_count
+        tests: [not_null]
+  - name: mart_portfolio_summary
+    columns:
+      - name: program_count
+        tests: [not_null]

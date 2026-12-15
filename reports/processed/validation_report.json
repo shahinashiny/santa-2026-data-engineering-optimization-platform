@@ -1,0 +1,8 @@
+{
+  "validation_scope": "structural_only",
+  "structurally_valid": 1000,
+  "structurally_invalid": 0,
+  "semantic_validation_performed": false,
+  "semantically_valid": null,
+  "note": "Structural checks do not prove puzzle correctness. Full replay requires official puzzles.csv."
+}

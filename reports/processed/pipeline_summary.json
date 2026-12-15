@@ -1,0 +1,56 @@
+{
+  "dataset_name": "Santa 2026 SOTA Portfolio Programs",
+  "snapshot_date": "2026-12-15",
+  "input_rows": 1000,
+  "input_columns": [
+    "id",
+    "program"
+  ],
+  "unique_ids": 1000,
+  "duplicate_id_rows": 0,
+  "missing_id_values": 0,
+  "missing_program_values": 0,
+  "id_set_matches_scored_0001_to_1000": true,
+  "total_instructions": 124457,
+  "mean_instructions_per_program": 124.457,
+  "median_instructions_per_program": 113.0,
+  "std_instructions_per_program_population": 59.527,
+  "min_instructions_per_program": 2,
+  "max_instructions_per_program": 265,
+  "p25_instructions": 93.0,
+  "p75_instructions": 166.0,
+  "structurally_valid_programs": 1000,
+  "structurally_invalid_programs": 0,
+  "semantic_validation_performed": false,
+  "semantically_valid_programs": null,
+  "total_operator_instructions": 124457,
+  "operator_counts": {
+    "+": 42666,
+    "-": 39017,
+    "*": 39599,
+    "/": 3175
+  },
+  "operator_shares_pct": {
+    "+": 34.282,
+    "-": 31.35,
+    "*": 31.817,
+    "/": 2.551
+  },
+  "mean_registers_touched": 36.296,
+  "median_registers_touched": 39.0,
+  "programs_using_all_48_registers": 265,
+  "in_place_write_instructions": 59906,
+  "same_source_operand_instructions": 4836,
+  "credit_source_records": 80,
+  "credit_source_kinds": {
+    "kernel": 48,
+    "dataset": 32
+  },
+  "credit_license_labels": [
+    "Apache 2.0 / Kaggle Public"
+  ],
+  "credit_steps_saved_field_sum_non_additive": 2839,
+  "credit_steps_saved_sum_note": "Descriptive sum of source metadata only; not a unique or additive portfolio improvement total.",
+  "warehouse_backend": "SQLite fallback (install the warehouse extra for DuckDB)",
+  "warehouse_file": "warehouse/santa_portfolio.sqlite"
+}

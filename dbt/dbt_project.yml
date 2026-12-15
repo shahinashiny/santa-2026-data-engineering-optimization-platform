@@ -1,0 +1,17 @@
+name: santa_portfolio
+version: '1.0.0'
+config-version: 2
+profile: santa_portfolio
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  santa_portfolio:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+seeds:
+  santa_portfolio:
+    +quote_columns: false

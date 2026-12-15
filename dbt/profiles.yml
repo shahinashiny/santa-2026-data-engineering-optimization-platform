@@ -1,0 +1,8 @@
+santa_portfolio:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../warehouse/santa_portfolio.duckdb
+      schema: main
+      threads: 1
