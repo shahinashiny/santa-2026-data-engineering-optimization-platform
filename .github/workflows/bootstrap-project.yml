@@ -28,6 +28,7 @@ jobs:
           tar -xJf /tmp/project.tar.xz -C .
           rm -rf .bootstrap
           rm -f .github/workflows/bootstrap-project.yml
+          rm -f .github/workflows/ci.yml
           git config user.name "Shahina Shaik"
           git config user.email "113369472+shahinashiny@users.noreply.github.com"
           git add -A
